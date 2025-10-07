@@ -1,0 +1,11 @@
+"Você conseguiria entender o código sem documentação?"
+Sim, porque os nomes dos métodos já explicam o que fazem: adicionar, subtrair, multiplicar e dividir são bem claros.
+
+"Foi necessário documentar?"
+Não muito, porque o código é simples. Mas documentar é bom para:
+
+Criar o hábito para códigos mais complexos
+
+Ajudar outras pessoas que vão ler o código
+
+Explicar casos especiais (como divisão por zero)
